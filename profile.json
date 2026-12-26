@@ -1,0 +1,82 @@
+{
+  "username": "Prateekvish-cloud",
+  "name": "Prateek Vishwakarma",
+  "accent": "#d7ff3c",
+  "roles": [
+    "B.Tech CSE Student",
+    "Full-Stack Developer",
+    "AI & ML Learner"
+  ],
+  "chips": [
+    "@Prateekvish-cloud",
+    "building real-world projects"
+  ],
+  "headlines": [
+    "B.Tech CSE student building real-world projects.",
+    "Python, C++, DSA & Full-Stack Development.",
+    "Learning AI & Machine Learning."
+  ],
+  "about": "B.Tech CSE student focused on Python, C++, DSA, and full-stack web development. I build practical apps including coding trackers, management systems, and AI tooling, aiming to become a software engineer at a product-based company.",
+  "now": "building Skill-Stack and learning AI & Machine Learning.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/prateek-pkv",
+      "url": "https://www.linkedin.com/in/prateek-pkv"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@Prateekvish-cloud",
+      "url": "https://github.com/Prateekvish-cloud"
+    },
+    {
+      "kind": "website",
+      "label": "Code Review AI",
+      "handle": "code-review-env",
+      "url": "https://prateekpro-code-review-env.hf.space"
+    }
+  ],
+  "work_subtitle": "featured repositories",
+  "projects": [
+    {
+      "repo": "Skill-Stack",
+      "description": "Account, login, and dashboard web app with coding-profile tracking and Docker.",
+      "language": "HTML",
+      "language_color": "#e34c26"
+    },
+    {
+      "repo": "hostel-erp",
+      "description": "Hostel management web app with auth, security, user modules, and file uploads.",
+      "language": "HTML",
+      "language_color": "#e34c26"
+    },
+    {
+      "repo": "code-review-env",
+      "description": "Hybrid AI code review environment for bugs, optimization, and security checks.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "Library-Management-System",
+      "description": "Console app to add, search, issue, return, and delete books in Python.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    }
+  ],
+  "tools": [
+    "py",
+    "cpp",
+    "java",
+    "js",
+    "html",
+    "css",
+    "fastapi",
+    "django",
+    "mysql",
+    "postgres",
+    "pytorch",
+    "git"
+  ]
+}
